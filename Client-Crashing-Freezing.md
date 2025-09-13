@@ -1,6 +1,4 @@
-### Hydra Tech︙Client Freezing + Crashing
-
-When client is crashing, the first thing to identify is if this is occurring during client start, or during gameplay. There are different troubleshooting steps to follow based on this.
+When the client is crashing, the first thing to identify is if this is occurring during client start or during gameplay. There are different troubleshooting steps to follow based on this.
 
 ## Client crashes on startup
 **1) I received an error message**
