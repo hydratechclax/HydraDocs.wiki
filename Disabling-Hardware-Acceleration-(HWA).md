@@ -14,7 +14,7 @@ Example:`start javaw -jar hydra-launcher-3.1.0.jar --mode=OFF`
 
 You can read more about client arguments [here](https://github.com/hydratechclax/HydraDocs/wiki/Client-Arguments).
 
-Anti Aliasing
+## Anti Aliasing
 
 If disabling HWA didn't resolve your issue, try disabling the 'Anti Aliasing' option within the GPU plugin.
 
