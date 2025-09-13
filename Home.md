@@ -2,7 +2,7 @@ Welcome to the HydraDocs wiki!
 
 [Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) *inprogress*
 
-/3rdpartyplugins - Plugins hub breakage
+[3rdpartyplugins](https://github.com/hydratechclax/HydraDocs/wiki/3rd-party-Plugins) - Plugin hub breakage
 
 /bugreport - Instructions on how to submit bug reports
 
