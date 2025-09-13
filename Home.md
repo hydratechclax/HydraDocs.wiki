@@ -24,7 +24,7 @@
 
 /mesx - Information on Menu Entry Swapper Extended syntax
 
-/No Access Error](https://github.com/hydratechclax/HydraDocs/wiki/No-Access) - No access to our client
+[No Access Error](https://github.com/hydratechclax/HydraDocs/wiki/No-Access) - No access to our client
 
 /regularrunelite - How to start our client in runelite mode
 
