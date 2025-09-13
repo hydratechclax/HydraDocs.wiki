@@ -1,4 +1,4 @@
-**Windows OS**
+### **Windows OS**
 
 Press the `⊞ Win` + `R` keys on your keyboard
 
@@ -10,7 +10,7 @@ Locate the `Hydra` folder and delete it
 
 Reload your client
 
-**Mac OS**
+### **Mac OS**
 
 Open the Finder application
 
