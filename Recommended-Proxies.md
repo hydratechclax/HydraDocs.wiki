@@ -1,7 +1,7 @@
 Typically we would always advise individuals to source their own proxies, but if you're unsure where to buy a proxy from, here are some suggestions:
 
 - [Ace Proxies](https://www.aceproxies.com/sign-up?ref=MzIzMDU0Mw==)
-- [IPRoyal](https://iproyal.com/?r=hydratech) (requires ID)
+- [IPRoyal](https://iproyal.com/?r=hydratech)
 
 When purchasing a proxy, please ensure it is **IPv4 SOCKS5**, we do not support other proxies such as HTTP.
 
