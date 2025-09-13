@@ -1,7 +1,7 @@
-Page 1
-
-Page 2
+[Home](https://github.com/hydratechclax/HydraDocs/wiki)
 
 [Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles)
 
-Page 4
+[Website](https://osrsplugins.com/home)
+
+[Discord](https://discord.gg/hydratech)
