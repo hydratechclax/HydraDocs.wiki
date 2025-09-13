@@ -47,3 +47,5 @@ Welcome to the HydraDocs wiki!
 /regularrunelite - How to start our client in runelite mode
 
 [Screenshots](https://github.com/hydratechclax/HydraDocs/wiki/Screenshots) - The best and easiest way to take screenshots/clips
+
+[Links](https://github.com/hydratechclax/HydraDocs/wiki/Links)
