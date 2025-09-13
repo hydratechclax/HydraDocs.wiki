@@ -1,15 +1,16 @@
 Our links
 
-HydraDocs - https://github.com/hydratechclax/HydraDocs/wiki
+- Hydra Tech Discord - https://discord.gg/hydratech
+- Essentials Discord - https://discord.gg/plugins
 
-Website - https://osrsplugins.com
+- HydraDocs - https://github.com/hydratechclax/HydraDocs/wiki
 
-Interactive Map - https://map.osrsplugins.com/
+- Website - https://osrsplugins.com
 
-Item DB - https://osrsplugins.com/items
+  - Interactive Map - https://map.osrsplugins.com/
 
-NPC DB - https://osrsplugins.com/npcs
+  - Item DB - https://osrsplugins.com/items
 
-Discord - https://discord.gg/hydratech & https://discord.gg/plugins
+  - NPC DB - https://osrsplugins.com/npcs
 
-Youtube - https://www.youtube.com/@hydra-tech
+- Youtube - https://www.youtube.com/@hydra-tech
