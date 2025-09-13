@@ -16,6 +16,8 @@ Welcome to the HydraDocs wiki!
 
 [Crashing/Freezing](https://github.com/hydratechclax/HydraDocs/wiki/Client-Crashing-Freezing) - Instructions on what to do if your client is crashing
 
+Dev Tools
+
 /defaultplugins - Default plugins in our client
 
 /disablehwa - How to disable hardware acceleration
