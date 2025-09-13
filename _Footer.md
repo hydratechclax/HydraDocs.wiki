@@ -1,1 +1,1 @@
-Website: https://osrsplugins.com | Discord: https://discord.gg/hydratech | small-colored-youtube Youtube: https://www.youtube.com/@hydra-tech
+https://github.com/CLorant/readme-social-icons/raw/main/small/light/discord.svg Website: https://osrsplugins.com | Discord: https://discord.gg/hydratech | small-colored-youtube Youtube: https://www.youtube.com/@hydra-tech
