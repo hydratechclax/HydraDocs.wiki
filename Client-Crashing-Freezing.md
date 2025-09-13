@@ -30,7 +30,9 @@ This is caused by an outdated plugin. First, confirm if it is an issue with a 3r
  - Launch RuneLite without any 3rd party plugins loading.
 
 This temporarily disables all 3rd party plugins which will allow you to confirm if the issue is caused by a 3rd party plugin. If the issue is no longer occurring, you should isolate which plugin it is and then uninstall the plugin. We are unable to provide support for 3rd party plugins as they are not developed by Hydra.
+
 **2) Crashing in general, teleporting, movement**
+
 General crashing is typically caused by Out of Memory issues. By default, the Hydra client allocates 1GB of memory usage. If you're consistently running with a wide range of plugins enabled, to prevent this crashing, it is recommended to increase the amount of memory which can be allocated to the client. To do this you can pass a JVM argument.
 - Using bat file
  - Add the following jvm launch argument BEFORE you specify the jar you're launching from: ``-Xmx2048m``
