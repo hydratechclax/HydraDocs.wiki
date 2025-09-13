@@ -11,3 +11,5 @@ Select **OFF** in the dropdown menu for Hardware acceleration inside the configu
 `--mode=OFF` can be passed to the launcher to disable HW acceleration directly. This needs to be used in conjunction with a batch file.  
 
 Example:`start javaw -jar hydra-launcher-3.1.0.jar --mode=OFF`
+
+You can read more about client arguments [here](https://github.com/hydratechclax/HydraDocs/wiki/Client-Arguments).
