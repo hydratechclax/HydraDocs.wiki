@@ -1,7 +1,5 @@
 *Welcome to the HydraDocs! Here you'll find a series of helpful documents and/or pages relating to Hydra Tech*
 
-## **Contents**
-
 [3rd Party Plugins](https://github.com/hydratechclax/HydraDocs/wiki/3rd-party-Plugins) - Plugin hub breakage
 
 [Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) *inprogress*
