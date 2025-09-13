@@ -48,4 +48,4 @@ Welcome to the HydraDocs wiki!
 
 [Screenshots](https://github.com/hydratechclax/HydraDocs/wiki/Screenshots) - The best and easiest way to take screenshots/clips
 
-[Links](https://github.com/hydratechclax/HydraDocs/wiki/Links)
+[Links](https://github.com/hydratechclax/HydraDocs/wiki/Links) - All of our official links
