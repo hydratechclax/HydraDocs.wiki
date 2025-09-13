@@ -1,1 +1,1 @@
-https://osrsplugins.com | https://discord.gg/hydratech | https://www.youtube.com/@hydra-tech
+Links: [Website](https://osrsplugins.com) | [Discord](https://discord.gg/hydratech) | [Youtube](https://www.youtube.com/@hydra-tech)
