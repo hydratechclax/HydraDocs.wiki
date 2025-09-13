@@ -1,4 +1,5 @@
 - HydraDocs - https://github.com/hydratechclax/HydraDocs/wiki
+
 - Hydra Tech Discord - https://discord.gg/hydratech
 - Hydra Tech Essentials Discord - https://discord.gg/plugins
 - Website - https://osrsplugins.com
