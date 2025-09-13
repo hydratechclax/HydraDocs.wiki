@@ -1,19 +1,19 @@
 Content
 
 
-# Jagex Account Importing
+## Jagex Account Importing
 Content
-# Legacy Account Support
+## Legacy Account Support
 Content
-# Automatic In-Client Proxies Per-Character And Global
+## Automatic In-Client Proxies Per-Character And Global
 Content
-# Break Handler Integration
+## Break Handler Integration
 Content
-# Fully Encrypted On Disk
+## Fully Encrypted On Disk
 Content
-# Better Profiles Importer
+## Better Profiles Importer
 Content
-# CSV Importer
+## CSV Importer
 Content
-# Account And Character Nicknames Like Better Profiles
+## Account And Character Nicknames Like Better Profiles
 Content
