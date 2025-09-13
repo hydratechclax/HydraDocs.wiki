@@ -6,9 +6,9 @@ Welcome to the HydraDocs wiki!
 
 [Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) *inprogress*
 
-[3rdpartyplugins](https://github.com/hydratechclax/HydraDocs/wiki/3rd-party-Plugins) - Plugin hub breakage
+[3rd Party Plugins](https://github.com/hydratechclax/HydraDocs/wiki/3rd-party-Plugins) - Plugin hub breakage
 
-[bugreport](https://github.com/hydratechclax/HydraDocs/wiki/Bug-Report) - Instructions on how to submit bug reports
+[Bug Reports](https://github.com/hydratechclax/HydraDocs/wiki/Bug-Report) - Instructions on how to submit bug reports
 
 /clearcache - Instructions on how to clear your hydra plugin cache
 
