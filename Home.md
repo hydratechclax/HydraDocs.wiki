@@ -4,9 +4,9 @@ Welcome to the HydraDocs wiki!
 
 **Contents**
 
-[Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) *inprogress*
-
 [3rd Party Plugins](https://github.com/hydratechclax/HydraDocs/wiki/3rd-party-Plugins) - Plugin hub breakage
+
+[Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) *inprogress*
 
 [Bug Reports](https://github.com/hydratechclax/HydraDocs/wiki/Bug-Report) - Instructions on how to submit bug reports
 
@@ -14,36 +14,36 @@ Welcome to the HydraDocs wiki!
 
 [Client Arguments](https://github.com/hydratechclax/HydraDocs/wiki/Client-Arguments) - Instructions on how to set up client args
 
+[Client Stealing Focus](https://github.com/hydratechclax/HydraDocs/wiki/Focus) - Support for focus issues
+
+[Client logs](https://github.com/hydratechclax/HydraDocs/wiki/Client-Logs) - Where to find the log files
+
 [Crashing/Freezing](https://github.com/hydratechclax/HydraDocs/wiki/Client-Crashing-Freezing) - Instructions on what to do if your client is crashing
 
 [Developer Tools](https://github.com/hydratechclax/HydraDocs/wiki/Developer-Tools) - A summary of what they do
 
-/defaultplugins - Default plugins in our client
-
 [Disabling Hardware Acceleration](https://github.com/hydratechclax/HydraDocs/wiki/Disabling-Hardware-Acceleration-(HWA)) - How to disable hardware acceleration
-
-/findingids - How to find item IDs
-
-[Client Stealing Focus](https://github.com/hydratechclax/HydraDocs/wiki/Focus) - Support for focus issues
 
 [FPS Issues](https://github.com/hydratechclax/HydraDocs/wiki/FPS-Issues) - Support for fps issues
 
-/gameupdate - Information on what happens when there is a game update
-
-[Client logs](https://github.com/hydratechclax/HydraDocs/wiki/Client-Logs) - Where to find the log files
-
 /mesx - Information on Menu Entry Swapper Extended syntax
 
-[No Access Error](https://github.com/hydratechclax/HydraDocs/wiki/No-Access) - No access to our client
-
-/noplugins - No plugins loaded in our client
-
-/proxysupport - How to use proxies
-
-[Recommended Proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) - Recommended proxies to use
+/No Access Error](https://github.com/hydratechclax/HydraDocs/wiki/No-Access) - No access to our client
 
 /regularrunelite - How to start our client in runelite mode
 
+[Links](https://github.com/hydratechclax/HydraDocs/wiki/Links) - All of our official links
+
+/findingids - How to find item IDs
+
+/gameupdate - Information on what happens when there is a game update
+
+/Defaultplugins - Default plugins in our client
+
+/Recommended Proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) - Recommended proxies to use
+
 [Screenshots](https://github.com/hydratechclax/HydraDocs/wiki/Screenshots) - The best and easiest way to take screenshots/clips
 
-[Links](https://github.com/hydratechclax/HydraDocs/wiki/Links) - All of our official links
+[No plugins loaded](https://github.com/hydratechclax/HydraDocs/wiki/No-plugins) - No plugins loaded in our client
+
+/proxysupport - How to use proxies
