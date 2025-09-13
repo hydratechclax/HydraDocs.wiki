@@ -36,7 +36,7 @@
 
 /Defaultplugins - Default plugins in our client
 
-/Recommended Proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) - Recommended proxies to use
+[Recommended Proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) - Recommended proxies to use
 
 [Screenshots](https://github.com/hydratechclax/HydraDocs/wiki/Screenshots) - The best and easiest way to take screenshots/clips
 
