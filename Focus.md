@@ -9,4 +9,5 @@ Then, with the client open and plugin running, press windows key to open start m
 Video Guide: https://i.imgur.com/CGh0sCJ.mp4
 
 Video Credit: https://x.com/Speedy_Edits
-Credit: https://github.com/bladeSk/StayFocused
+
+Stay Focused Credit: https://github.com/bladeSk/StayFocused
