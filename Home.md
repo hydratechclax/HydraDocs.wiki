@@ -1,6 +1,4 @@
-Welcome to the HydraDocs wiki!
-
-*A series of helpful documents and/or pages relating to Hydra Tech*
+*Welcome to the HydraDocs wiki! Here you'll find a series of helpful documents and/or pages relating to Hydra Tech*
 
 **Contents**
 
