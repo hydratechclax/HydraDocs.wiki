@@ -13,3 +13,9 @@ Select **OFF** in the dropdown menu for Hardware acceleration inside the configu
 Example:`start javaw -jar hydra-launcher-3.1.0.jar --mode=OFF`
 
 You can read more about client arguments [here](https://github.com/hydratechclax/HydraDocs/wiki/Client-Arguments).
+
+Anti Aliasing
+
+If disabling HWA didn't resolve your issue, try disabling the 'Anti Aliasing' option within the GPU plugin.
+
+![alt](https://cdn.discordapp.com/attachments/1030773155033272400/1129053727056220331/image.png?ex=68c62579&is=68c4d3f9&hm=bb4989e0a418a912f01a1490fd739873d85262b211eabceaf0d967b311ea4f81&)
