@@ -3,7 +3,7 @@
 When client is crashing, the first thing to identify is if this is occurring during client start, or during gameplay. There are different troubleshooting steps to follow based on this.
 
 ## Client crashes on startup
-**1) I received an error message **
+**1) I received an error message**
 
 Read what the error message says:
 - ``You do not have access to our launcher!`` 
