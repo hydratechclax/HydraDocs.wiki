@@ -1,1 +1,1 @@
-Find our plugins at https://osrsplugins.com | Purchase our plugins at https://discord.gg/hydratech
+Website: https://osrsplugins.com | Discord: https://discord.gg/hydratech | small-colored-youtube Youtube: https://www.youtube.com/@hydra-tech
