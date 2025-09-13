@@ -1,6 +1,8 @@
 Welcome to the HydraDocs wiki!
 
-#- A series of helpful documents and/or pages relating to Hydra Tech products
+*A series of helpful documents and/or pages relating to Hydra Tech products*
+
+**Contents**
 
 [Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) *inprogress*
 
