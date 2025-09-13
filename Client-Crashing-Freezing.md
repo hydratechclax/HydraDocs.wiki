@@ -25,7 +25,7 @@ This is caused by an outdated plugin. First, confirm if it is an issue with a 3r
 - Using bat file, add the following launch argument:
 ``"%localappdata%\runelite\runelite.exe" --safe-mode``
 - Using Runelite (Configure)
- -     Access the Runelite (Configure) GUI screen. For Windows, this can be quickly found by searching for it in the start menu. 
+ - Access the Runelite (Configure) GUI screen. For Windows, this can be quickly found by searching for it in the start menu. 
  - On the Configure GUI, check the box for **Safe Mode** and click Save
  - Launch RuneLite without any 3rd party plugins loading.
 
@@ -40,7 +40,7 @@ General crashing is typically caused by Out of Memory issues. By default, the Hy
  - ``start javaw -jar -Xmx2048m hydra-launcher-2.0.1.jar``
  - With proxy: ``start javaw -jar -Xmx2048m hydra-launcher-2.0.1.jar --proxy=123.456.789.10:PORT:USERNAME:PASSWORD``
 - Using Runelite (Configure)
- -     Locate the 'JVM Arguments' field inside the configuration window launched by using the RuneLite (configure) shortcut. For Windows, this can be quickly found by searching for it in the start menu. 
+ - Locate the 'JVM Arguments' field inside the configuration window launched by using the RuneLite (configure) shortcut. For Windows, this can be quickly found by searching for it in the start menu. 
  - Within the JVM arguments field, add the following launch argument: ``-Xmx2048m``
  - Click Save, then launch your client
 - This allocates 2GB of memory instead of 1GB, which should prevent further crashing. If you're still having issues you can continue to increase this value to either 3GB (3076m), 4GB (4096m) , up to 8GB (8192m)
