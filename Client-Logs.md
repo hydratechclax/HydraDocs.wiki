@@ -13,4 +13,4 @@
 
 **Do not send your client logs to unknown people, or post them in public chat channels; they may contain sensitive information.**
 
-https://i.imgur.com/T2diVvE.png
+![alt](https://i.imgur.com/T2diVvE.png)
