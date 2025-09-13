@@ -20,8 +20,6 @@ Welcome to the HydraDocs wiki!
 
 /disablehwa - How to disable hardware acceleration
 
-/discordlinks - Links to our official discord servers
-
 /findingids - How to find item IDs
 
 /focus - Support for focus issues
