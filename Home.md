@@ -1,3 +1,45 @@
 Welcome to the HydraDocs wiki!
 
-[Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles)
+[Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) *inprogress*
+
+/3rdpartyplugins - Plugins hub breakage
+
+/bugreport - Instructions on how to submit bug reports
+
+/clearcache - Instructions on how to clear your hydra plugin cache
+
+/clientargs - Instructions on how to set up client args
+
+/crashing - Instructions on what to do if your client is crashing
+
+/defaultplugins - Default plugins in our client
+
+/disablehwa - How to disable hardware acceleration
+
+/discordlinks - Links to our official discord servers
+
+/findingids - How to find item IDs
+
+/focus - Support for focus issues
+
+/fps - Support for fps issues
+
+/gameupdate - Information on what happens when there is a game update
+
+/launcher - Create launcher embed
+
+/logs - Where to find the log files
+
+/mesx - Information on Menu Entry Swapper Extended syntax
+
+/noaccess - No access to our client
+
+/noplugins - No plugins loaded in our client
+
+/pluginlist - Information on where to find our full plugin list
+
+/proxysupport - How to use proxies
+
+/recommendedproxies - Recommended proxies to use
+
+/regularrunelite - How to start our client in runelite mode
