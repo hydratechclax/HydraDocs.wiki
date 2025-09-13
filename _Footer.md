@@ -1,1 +1,1 @@
-test
+Find our plugins at https://osrsplugins.com | Purchase our plugins at https://discord.gg/hydratech
