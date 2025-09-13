@@ -36,8 +36,6 @@ Welcome to the HydraDocs wiki!
 
 /noplugins - No plugins loaded in our client
 
-/pluginlist - Information on where to find our full plugin list
-
 /proxysupport - How to use proxies
 
 /recommendedproxies - Recommended proxies to use
