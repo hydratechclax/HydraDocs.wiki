@@ -3,7 +3,7 @@ Please use the template below as a guide on how to submit bugs/issues properly. 
 Where possible, please provide:
 - Detailed explanation of what happened
 - Plugin(s) involved, and what settings were enabled/disabled (screenshot is preferred)
-- Your client logs (Refer to the [Client Logs Page](https://github.com/hydratechclax/HydraDocs/wiki/Client-Logs), do not post these in public channels)
+- Your [Client Logs](https://github.com/hydratechclax/HydraDocs/wiki/Client-Logs) **Do not post these in public channels.**
 - Videos of Issues(s)
   - Ensure any relevant status overlays/panels are showing
   - Set your report button plugin to show your local time so we can match up video to logs
