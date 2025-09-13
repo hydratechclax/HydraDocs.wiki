@@ -5,5 +5,6 @@
 - Website - https://osrsplugins.com
   - Interactive Map - https://map.osrsplugins.com/
   - Item DB - https://osrsplugins.com/items
+
   - NPC DB - https://osrsplugins.com/npcs
 - Youtube - https://www.youtube.com/@hydra-tech
