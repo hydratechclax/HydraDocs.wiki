@@ -45,3 +45,5 @@ Welcome to the HydraDocs wiki!
 /recommendedproxies - Recommended proxies to use
 
 /regularrunelite - How to start our client in runelite mode
+
+[Screenshots](https://github.com/hydratechclax/HydraDocs/wiki/Screenshots) - The best and easiest way to take screenshots/clips
