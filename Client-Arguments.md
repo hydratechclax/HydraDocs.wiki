@@ -1,6 +1,3 @@
-/clientargs
-
-### Hydra Tech ︙ Arguments
 Arguments are optional values that can be passed to alter how your Hydra client launches. Mainly, this is used to add default Hydra profiles, RuneLite profiles, and Proxies that load on client startup. There are two types of arguments, JVM arguments, and more commonly used, client arguments. Below is a list of available command line arguments and where they can be added:
 
 **JVM Arguments**
