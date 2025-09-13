@@ -10,11 +10,11 @@ Welcome to the HydraDocs wiki!
 
 [Bug Reports](https://github.com/hydratechclax/HydraDocs/wiki/Bug-Report) - Instructions on how to submit bug reports
 
-[clearcache](https://github.com/hydratechclax/HydraDocs/wiki/Clearing-the-Cache) - Instructions on how to clear your hydra plugin cache
+[Clearing the Cache](https://github.com/hydratechclax/HydraDocs/wiki/Clearing-the-Cache) - Instructions on how to clear your hydra plugin cache
 
-[clientargs](https://github.com/hydratechclax/HydraDocs/wiki/Client-Arguments) - Instructions on how to set up client args
+[Client Arguments](https://github.com/hydratechclax/HydraDocs/wiki/Client-Arguments) - Instructions on how to set up client args
 
-[crashing](https://github.com/hydratechclax/HydraDocs/wiki/Client-Crashing-Freezing) - Instructions on what to do if your client is crashing
+[Crashing/Freezing](https://github.com/hydratechclax/HydraDocs/wiki/Client-Crashing-Freezing) - Instructions on what to do if your client is crashing
 
 /defaultplugins - Default plugins in our client
 
