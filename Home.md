@@ -10,7 +10,7 @@ Welcome to the HydraDocs wiki!
 
 [Bug Reports](https://github.com/hydratechclax/HydraDocs/wiki/Bug-Report) - Instructions on how to submit bug reports
 
-/clearcache - Instructions on how to clear your hydra plugin cache
+[clearcache](https://github.com/hydratechclax/HydraDocs/wiki/Clearing-the-Cache) - Instructions on how to clear your hydra plugin cache
 
 /clientargs - Instructions on how to set up client args
 
