@@ -8,7 +8,7 @@ Welcome to the HydraDocs wiki!
 
 [3rdpartyplugins](https://github.com/hydratechclax/HydraDocs/wiki/3rd-party-Plugins) - Plugin hub breakage
 
-/bugreport - Instructions on how to submit bug reports
+[bugreport](https://github.com/hydratechclax/HydraDocs/wiki/Bug-Report) - Instructions on how to submit bug reports
 
 /clearcache - Instructions on how to clear your hydra plugin cache
 
@@ -30,9 +30,7 @@ Welcome to the HydraDocs wiki!
 
 /gameupdate - Information on what happens when there is a game update
 
-/launcher - Create launcher embed
-
-/logs - Where to find the log files
+[Client logs](https://github.com/hydratechclax/HydraDocs/wiki/Client-Logs) - Where to find the log files
 
 /mesx - Information on Menu Entry Swapper Extended syntax
 
