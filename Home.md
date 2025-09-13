@@ -12,9 +12,9 @@ Welcome to the HydraDocs wiki!
 
 [clearcache](https://github.com/hydratechclax/HydraDocs/wiki/Clearing-the-Cache) - Instructions on how to clear your hydra plugin cache
 
-/clientargs - Instructions on how to set up client args
+[clientargs](https://github.com/hydratechclax/HydraDocs/wiki/Client-Arguments) - Instructions on how to set up client args
 
-/crashing - Instructions on what to do if your client is crashing
+[crashing](https://github.com/hydratechclax/HydraDocs/wiki/Client-Crashing-Freezing) - Instructions on what to do if your client is crashing
 
 /defaultplugins - Default plugins in our client
 
