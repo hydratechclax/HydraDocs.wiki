@@ -16,17 +16,17 @@ Welcome to the HydraDocs wiki!
 
 [Crashing/Freezing](https://github.com/hydratechclax/HydraDocs/wiki/Client-Crashing-Freezing) - Instructions on what to do if your client is crashing
 
-Dev Tools
+[Developer Tools](https://github.com/hydratechclax/HydraDocs/wiki/Developer-Tools) - A summary of what they do
 
 /defaultplugins - Default plugins in our client
 
-/disablehwa - How to disable hardware acceleration
+[Disabling Hardware Acceleration](https://github.com/hydratechclax/HydraDocs/wiki/Disabling-Hardware-Acceleration-(HWA)) - How to disable hardware acceleration
 
 /findingids - How to find item IDs
 
-/focus - Support for focus issues
+[Client Stealing Focus](https://github.com/hydratechclax/HydraDocs/wiki/Focus) - Support for focus issues
 
-/fps - Support for fps issues
+[FPS Issues](https://github.com/hydratechclax/HydraDocs/wiki/FPS-Issues) - Support for fps issues
 
 /gameupdate - Information on what happens when there is a game update
 
@@ -34,13 +34,13 @@ Dev Tools
 
 /mesx - Information on Menu Entry Swapper Extended syntax
 
-/noaccess - No access to our client
+[No Access Error](https://github.com/hydratechclax/HydraDocs/wiki/No-Access) - No access to our client
 
 /noplugins - No plugins loaded in our client
 
 /proxysupport - How to use proxies
 
-/recommendedproxies - Recommended proxies to use
+[Recommended Proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) - Recommended proxies to use
 
 /regularrunelite - How to start our client in runelite mode
 
