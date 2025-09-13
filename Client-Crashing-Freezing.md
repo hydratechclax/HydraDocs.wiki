@@ -12,6 +12,7 @@ Read what the error message says:
  - Type **/gameupdate** in any server for more info
 - ``An unexpected error has occurred``
  - This error can occur for many reasons. Click on the button that says **'Open Logs Folder'** to the right of the error message, and DM your client.log file to one of the helpers to investigate further (DO NOT post this log in any public chat)
+
 **2) I did not receive an error message**
 - If you use proxies to connect, check your proxy configuration and ensure you are passing the correct credentials/IP. You can confirm if this is the issue by checking your client.log file for any Socket Connect errors (type **/logs** for information on getting your logs)
 - If using any -Xmx args to increase memory allocation, it is important these be configured properly or will cause crashing. Check **/clientargs** if you're unsure about how to configure these
