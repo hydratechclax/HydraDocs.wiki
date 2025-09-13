@@ -1,6 +1,6 @@
 [Home](https://github.com/hydratechclax/HydraDocs/wiki)
 
-[Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) *(NEW)*
+[Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) **(NEW)**
 
 [Website](https://osrsplugins.com/home)
 
