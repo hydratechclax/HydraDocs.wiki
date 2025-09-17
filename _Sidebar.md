@@ -4,4 +4,4 @@
 
 [Discord](https://discord.gg/hydratech)
 
-[Youtube](www.youtube.com/@hydra-tech)
+[Youtube](www.youtube.com/hydra-tech)
