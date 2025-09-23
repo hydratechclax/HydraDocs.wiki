@@ -7,6 +7,7 @@ Content!
 
 ![alt](https://i.imgur.com/DvUzpb7.png)
 
+Looking for proxies? Visit our [recommended proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) page.
 
 
 ## Jagex Account Importing
