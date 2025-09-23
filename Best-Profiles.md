@@ -2,9 +2,6 @@ Best Profiles is an upgrade to our existing Better Profiles plugin, allowing cle
 
 ## Legacy Account Support
 
-
-Content!
-
 1. [Enable Best Profiles](https://imgur.com/a/zK3zIjv)
 2. [Navigate to the Best Profiles tab](https://imgur.com/a/voRWam9)
 3. [Click 'Add New Legacy'](https://imgur.com/a/mABa5QH)
