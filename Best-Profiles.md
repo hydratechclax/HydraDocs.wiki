@@ -30,15 +30,18 @@ Content
 ## CSV Importer
 If you have bulk legacy logins, you may prefer importing the credentials using a csv format.
 
-Format: `nickname,login,password,bankpin,proxy`
+Format: `nickname,login,password,bankpin,proxy` (1 account per line)
 
 Empty values are allowed, and each line must have at least nickname,login,password specified (nickname can be empty)
+
 **Examples:**
 
 Empty nickname:
 `,hello@gmail.com,password123,0586,12.34.56.78:12345:goodusername:myproxypassword`
+
 No proxy:
 `nickname,abc@def.ghk,133typ4ssw0rd,3719,`
+
 Just login:
 `,login@email.com,supersecurepassword,,`
 
