@@ -4,8 +4,12 @@ Best Profiles is an upgrade to our existing Better Profiles plugin, allowing cle
 
 
 Content!
+
 [Enable Best Profiles](https://imgur.com/a/zK3zIjv)
-Click into Best Profiles tab 
+[Navigate to the Best Profiles tab](https://imgur.com/a/voRWam9)
+[Click 'Add New Legacy'](https://imgur.com/a/mABa5QH)
+
+
 ![alt](https://i.imgur.com/DvUzpb7.png)
 
 Looking for proxies? Visit our [recommended proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) page.
