@@ -12,9 +12,6 @@ Best Profiles is an upgrade to our existing Better Profiles plugin, allowing cle
 
 ![alt](https://i.imgur.com/M30T888.png)
 
-Looking for proxies? Visit our [recommended proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) page.
-
-
 ## Adding Jagex Accounts
 1. [Enable Best Profiles](https://imgur.com/a/zK3zIjv)
 2. [Navigate to the Best Profiles tab](https://imgur.com/a/voRWam9)
@@ -34,6 +31,7 @@ You can apply a global proxy to the client by selecting ['Apply Proxy' at the to
 
 These can be set by editing the character details against each character record (pencil icon). Please see the information above on Adding Legacy/Jagex Accounts, which touches upon proxies in the later steps.
 
+Looking for proxies? Visit our [recommended proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) page.
 
 ## Break Handler Integration
 [Best Profiles is fully integrated into Break Handler, meaning that you can select from any of the accounts that you've added (Legacy and Jagex Accounts)](https://i.imgur.com/gEYxeVf.png)
