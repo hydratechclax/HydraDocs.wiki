@@ -26,8 +26,24 @@ Content
 Content
 ## Better Profiles Importer
 Content
+
 ## CSV Importer
-To import legacy accounts you can use the below format
-`Nickname,Username,Password`
+If you have bulk legacy logins, you may prefer importing the credentials using a csv format.
+
+Format: `nickname,login,password,bankpin,proxy`
+
+Empty values are allowed, and each line must have at least nickname,login,password specified (nickname can be empty)
+**Examples:**
+
+Empty nickname:
+`,hello@gmail.com,password123,0586,12.34.56.78:12345:goodusername:myproxypassword`
+No proxy:
+`nickname,abc@def.ghk,133typ4ssw0rd,3719,`
+Just login:
+`,login@email.com,supersecurepassword,,`
+
+Everything:
+`mycoolaccount,blueiscool@gmail.com,heforcedmetowritethat,7264,98.76.54.32:6666:username2:password2`
+
 ## Account And Character Nicknames Like Better Profiles
 Content
