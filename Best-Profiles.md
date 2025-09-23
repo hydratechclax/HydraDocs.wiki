@@ -71,7 +71,7 @@ Everything:
 ## Saving & Reloading data
 **WARNING:** You can overwrite your stored Best Profiles Data in an undesired way, causing data loss if you're not careful.
 
-'Save Data' - This will allow you to 1) Save any adjustments to characters you made, as well as change your Best profiles plugin
+'Save Data' - This will allow you to 1) Save any adjustments to characters you made and 2) Change your Best profiles plugin password
 
 'Reload Data' - This will allow you to reload/refresh an existing client to reflect changes you've made on another client.
 This feature is only relevant if you're playing on multiple clients.
