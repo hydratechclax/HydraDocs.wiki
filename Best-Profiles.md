@@ -28,7 +28,7 @@ Looking for proxies? Visit our [recommended proxies](https://github.com/hydratec
 
 **Global Proxy**
 
-You can apply a global proxy to the client by selecting ['Apply Proxy' at the top of Best Profiles](https://i.imgur.com/ZATnSr6.png)
+You can apply a global proxy to the client by selecting ['Apply Proxy' at the top of Best Profiles](https://i.imgur.com/ZATnSr6.png), this can subsequently be cleared by clicking the 'Clear Proxy' button.
 
 **Character Proxies**
 
@@ -68,5 +68,5 @@ Just login:
 Everything:
 `mycoolaccount,blueiscool@gmail.com,heforcedmetowritethat,7264,98.76.54.32:6666:username2:password2`
 
-## Account And Character Nicknames Like Better Profiles
-Content
+## Additional Information
+
