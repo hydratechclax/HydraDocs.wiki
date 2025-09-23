@@ -44,9 +44,8 @@ Best Profiles remains fully encrypted on your disk. As a result, if you forget y
 ## Better Profiles Importer
 Import existing Better Profiles Accounts
 1. [Click 'Import from Better Profiles'](https://i.imgur.com/9P9IUL4.png)
-2. [Enter your Better Profiles Password](https://i.imgur.com/K7T2EYs.png)
-3. Click OK
-4. [Your characters have been imported](https://i.imgur.com/o8Syxy2.png)
+2. [Enter your Better Profiles Password and Click 'OK'](https://i.imgur.com/K7T2EYs.png)
+3. [Your characters have been imported](https://i.imgur.com/o8Syxy2.png)
 
 ## CSV Importer
 If you have bulk legacy logins, you may prefer importing the credentials using a csv format.
