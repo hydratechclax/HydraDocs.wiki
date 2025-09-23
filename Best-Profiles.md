@@ -5,7 +5,8 @@ Best Profiles is an upgrade to our existing Better Profiles plugin, allowing cle
 1. [Enable Best Profiles](https://imgur.com/a/zK3zIjv)
 2. [Navigate to the Best Profiles tab](https://imgur.com/a/voRWam9)
 3. [Click 'Add New Legacy'](https://imgur.com/a/mABa5QH)
-4. Populate the relevant fields with your account credentials. Refer to the populated example below for guidance *(Please note: Proxies are optional)*
+4. Populate the relevant fields with your account credentials. Refer to the populated example below for guidance 
+*(Please note: Proxies are optional)*
 5. [Click 'OK', the account will now be listed under your Legacy Characters and you can use this to log in](https://i.imgur.com/ppFI0Nr.png)
 
 ![alt](https://i.imgur.com/M30T888.png)
