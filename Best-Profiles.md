@@ -27,9 +27,11 @@ Looking for proxies? Visit our [recommended proxies](https://github.com/hydratec
 ## Automatic In-Client Proxies Per-Character And Global
 
 **Global Proxy**
+
 You can apply a global proxy to the client by selecting ['Apply Proxy' at the top of Best Profiles](https://i.imgur.com/ZATnSr6.png)
 
 **Character Proxies**
+
 These can be set by editing the character details against each character record (pencil icon). Please see the information above on Adding Legacy/Jagex Accounts, which touches upon proxies in the later steps.
 
 
