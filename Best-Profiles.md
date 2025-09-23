@@ -5,9 +5,9 @@ Best Profiles is an upgrade to our existing Better Profiles plugin, allowing cle
 1. [Enable Best Profiles](https://imgur.com/a/zK3zIjv)
 2. [Navigate to the Best Profiles tab](https://imgur.com/a/voRWam9)
 3. [Click 'Add New Legacy'](https://imgur.com/a/mABa5QH)
+4. Populate the relevant fields with your account credentials. Refer to the populated example below for guidance.
 
-
-![alt](https://i.imgur.com/DvUzpb7.png)
+![alt](https://i.imgur.com/M30T888.png)
 
 Looking for proxies? Visit our [recommended proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) page.
 
