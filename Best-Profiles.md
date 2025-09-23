@@ -68,5 +68,12 @@ Just login:
 Everything:
 `mycoolaccount,blueiscool@gmail.com,heforcedmetowritethat,7264,98.76.54.32:6666:username2:password2`
 
-## Additional Information
+## Saving & Reloading data
+**WARNING:** - If not careful, you can overwrite your stored Best Profiles Data.
+
+'Save Data' - This will allow you to 1) Save any adjustments to characters you made, as well as change your Best profiles plugin
+
+'Reload Data' - This will allow you to reload/refresh an existing client to reflect changes you've made on another client.
+This feature is only relevant if you're playing on multiple clients.
+
 
