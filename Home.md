@@ -2,7 +2,7 @@
 
 [3rd Party Plugins](https://github.com/hydratechclax/HydraDocs/wiki/3rd-party-Plugins) - Plugin hub breakage
 
-[Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) *inprogress*
+[Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles) - Our upgraded profiles plugin
 
 [Bug Reports](https://github.com/hydratechclax/HydraDocs/wiki/Bug-Report) - Instructions on how to submit bug reports
 
