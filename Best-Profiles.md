@@ -1,9 +1,15 @@
 Best Profiles is an upgrade to our existing Better Profiles plugin, allowing clean and simple integration of both legacy accounts and Jagex launcher accounts. Alongside this, we've also added support for proxies to be added within the client at the character level, alongside the existing global level. Full guidance and additional details can be found below.
 
+## Legacy Account Support
+
+
+Content![alt](https://imgur.com/DvUzpb7)
+
+
+
 ## Jagex Account Importing
 Content
-## Legacy Account Support
-Content
+
 ## Automatic In-Client Proxies Per-Character And Global
 Content
 ## Break Handler Integration
