@@ -34,10 +34,10 @@ These can be set by editing the character details against each character record 
 Looking for proxies? Visit our [recommended proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) page.
 
 ## Break Handler Integration
-[Best Profiles is fully integrated into Break Handler, meaning that you can select from any of the accounts that you've added (Legacy and Jagex Accounts)](https://i.imgur.com/gEYxeVf.png)
+[Best Profiles is fully integrated into Break Handler, meaning that you can select from any of the accounts that you've added (Legacy and Jagex Accounts).](https://i.imgur.com/gEYxeVf.png)
 
 ## Fully Encrypted On Disk
-Best Profiles remains fully encrypted on your disk. As a result, if you forget your password, the data is not recoverable. You will need to reset Best Profiles and start from scratch
+Best Profiles remains fully encrypted on your disk. As a result, if you forget your password, the data is not recoverable. You will need to reset Best Profiles and start from scratch.
 
 ## Better Profiles Importer
 Import existing Better Profiles Accounts
@@ -69,7 +69,7 @@ Everything:
 ## Saving & Reloading data
 **WARNING:** You can overwrite your stored Best Profiles Data in an undesired way, causing data loss if you're not careful.
 
-'Save Data' - This will allow you to 1) Save any adjustments to characters you made and 2) Change your Best profiles plugin password
+'Save Data' - This will allow you to 1) Save any adjustments to characters you made and 2) Change your Best profiles plugin password.
 
 'Reload Data' - This will allow you to reload/refresh an existing client to reflect changes you've made on another client.
 This feature is only relevant if you're playing on multiple clients.
