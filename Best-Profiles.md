@@ -36,8 +36,7 @@ These can be set by editing the character details against each character record 
 
 
 ## Break Handler Integration
-Best Profiles is fully integrated into Break Handler, meaning that you can select from any of the accounts that you've added (Legacy and Jagex Accounts)
-![alt](https://i.imgur.com/gEYxeVf.png)
+![Best Profiles is fully integrated into Break Handler, meaning that you can select from any of the accounts that you've added (Legacy and Jagex Accounts)](https://i.imgur.com/gEYxeVf.png)
 ## Fully Encrypted On Disk
 Content
 ## Better Profiles Importer
