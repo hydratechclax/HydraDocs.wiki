@@ -3,7 +3,8 @@ Best Profiles is an upgrade to our existing Better Profiles plugin, allowing cle
 ## Legacy Account Support
 
 
-Content![alt](https://imgur.com/DvUzpb7)
+Content!
+[alt](https://i.imgur.com/DvUzpb7.png)
 
 
 
