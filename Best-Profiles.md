@@ -8,6 +8,7 @@ Best Profiles is an upgrade to our existing Better Profiles plugin, allowing cle
 4. Populate the relevant fields with your account credentials. See image below for guidance
 *(Proxies are optional)*
 5. [Click 'OK', the account will now be listed under your Legacy Characters and you can use this to log in](https://i.imgur.com/ppFI0Nr.png)
+6. You can edit the character credentials or assigned proxy at any point by clicking the pencil icon next to the character within the character list
 
 ![alt](https://i.imgur.com/M30T888.png)
 
