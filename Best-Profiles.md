@@ -69,7 +69,7 @@ Everything:
 `mycoolaccount,blueiscool@gmail.com,heforcedmetowritethat,7264,98.76.54.32:6666:username2:password2`
 
 ## Saving & Reloading data
-**WARNING:** - If not careful, you can overwrite your stored Best Profiles Data.
+**WARNING:** - If not careful, you can overwrite your stored Best Profiles Data in an undesired way, causing data loss.
 
 'Save Data' - This will allow you to 1) Save any adjustments to characters you made, as well as change your Best profiles plugin
 
