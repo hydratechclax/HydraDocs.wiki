@@ -1,6 +1,6 @@
 Best Profiles is an upgrade to our existing Better Profiles plugin, allowing clean and simple integration of both legacy accounts and Jagex launcher accounts. Alongside this, we've also added support for proxies to be added within the client at the character level, alongside the existing global level. Full guidance and additional details can be found below.
 
-## Legacy Account Support
+## Adding Legacy Accounts
 
 1. [Enable Best Profiles](https://imgur.com/a/zK3zIjv)
 2. [Navigate to the Best Profiles tab](https://imgur.com/a/voRWam9)
@@ -15,17 +15,24 @@ Best Profiles is an upgrade to our existing Better Profiles plugin, allowing cle
 Looking for proxies? Visit our [recommended proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) page.
 
 
-## Jagex Account Importing
+## Adding Jagex Accounts
 1. [Enable Best Profiles](https://imgur.com/a/zK3zIjv)
 2. [Navigate to the Best Profiles tab](https://imgur.com/a/voRWam9)
 3. [Click 'Add New Jagex'](https://i.imgur.com/rGZunuj.png)
 4. [Log into your Jagex Account in the window that opened](https://i.imgur.com/u4fR7uG.png)
 5. [Once logged in, you will see a list of accounts being imported to Best Profiles](https://i.imgur.com/TbfW8fD.png)
 6. [All characters tied to your Jagex Account will now be listed in your Best Profiles](https://i.imgur.com/ceuvjyC.png)
-7. [You can apply a proxy to this Jagex Account by clicking the pencil next to the character within the list](https://i.imgur.com/I4JDIeQ.png)
+7. [You can apply a proxy to these Characters within your Jagex Account by clicking the pencil next to the character](https://i.imgur.com/I4JDIeQ.png)
 
 ## Automatic In-Client Proxies Per-Character And Global
-Content
+
+**Global Proxy**
+You can apply a global proxy to the client by selecting ['Apply Proxy' at the top of Best Profiles](https://i.imgur.com/ZATnSr6.png)
+
+**Character Proxies**
+These can be set by editing the character details against each character record (pencil icon). Please see the information above on Adding Legacy/Jagex Accounts, which touches upon proxies in the later steps.
+
+
 ## Break Handler Integration
 Content
 ## Fully Encrypted On Disk
