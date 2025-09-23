@@ -4,6 +4,7 @@ Best Profiles is an upgrade to our existing Better Profiles plugin, allowing cle
 
 
 Content!
+![[alt](https://i.imgur.com/DvUzpb7.png)](url)
 [alt](https://i.imgur.com/DvUzpb7.png)
 
 
