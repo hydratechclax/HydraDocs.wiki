@@ -1,3 +1,7 @@
+Jagex Account/Launcher Users: Please download and install the launcher as normal. Once installed, simply select 'Runelite' within the Jagex launcher to access our plugins. Alternatively, you can use the Jar Launcher in conjunction with [Best Profiles](https://github.com/hydratechclax/HydraDocs/wiki/Best-Profiles)
+
+Current Launcher Version - Windows: 3.2.0 OSX: 3.2.0 (Released 9th October 2025).
+
 ## Jar Launcher
 
 1. Download the Jar launcher [[click here](https://osrsplugins.com/static/natives/hydra-launcher-3.2.0.jar)]
