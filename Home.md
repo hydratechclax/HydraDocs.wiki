@@ -22,6 +22,8 @@
 
 [Download Links](https://github.com/hydratechclax/HydraDocs/wiki/Download-Links) - Client Download Links
 
+Fees -
+
 [FPS Issues](https://github.com/hydratechclax/HydraDocs/wiki/FPS-Issues) - Support for fps issues
 
 /mesx - Information on Menu Entry Swapper Extended syntax
@@ -39,6 +41,8 @@
 /Defaultplugins - Default plugins in our client
 
 [Recommended Proxies](https://github.com/hydratechclax/HydraDocs/wiki/Recommended-Proxies) - Recommended proxies to use
+
+Roles & Freebies
 
 [Screenshots](https://github.com/hydratechclax/HydraDocs/wiki/Screenshots) - The best and easiest way to take screenshots/clips
 
