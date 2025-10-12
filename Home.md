@@ -20,6 +20,8 @@
 
 [Disabling Hardware Acceleration](https://github.com/hydratechclax/HydraDocs/wiki/Disabling-Hardware-Acceleration-(HWA)) - How to disable hardware acceleration
 
+[Download Links](https://github.com/hydratechclax/HydraDocs/wiki/Download-Links) - Client Download Links
+
 [FPS Issues](https://github.com/hydratechclax/HydraDocs/wiki/FPS-Issues) - Support for fps issues
 
 /mesx - Information on Menu Entry Swapper Extended syntax
