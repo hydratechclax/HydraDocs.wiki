@@ -1,4 +1,4 @@
-# Jar Launcher
+## Jar Launcher
 
 1. Download the Jar launcher [[click here](https://osrsplugins.com/static/natives/hydra-launcher-3.2.0.jar)]
 2. Ensure you have OpenJDK17 Installed
@@ -9,7 +9,7 @@
 7. Launch the hydra-launcher-3.2.0.jar jar using OpenJDK
 8. The Hydra Runelite client will begin to launch. You will be asked to authorise your discord account with Hydra Tech's OpenID application, ensure you do so with the correct discord account that you purchased the plugins with
 
-# Windows 64-bit
+## Windows 64-bit
 
 1. Download the client launcher [[click here](https://osrsplugins.com/static/natives/hydra-launcher-3.2.0-x64-setup.exe)]
 2. Right-click the downloaded file (hydra-launcher-3.2.0-x64-setup.exe), and select Run as administrator
@@ -21,7 +21,7 @@
 8. Open Runelite by using the Windows search feature or by using the Runelite desktop icon shortcut (if you opted for this)
 9. The Hydra Runelite client will begin to launch. You will be asked to authorise your discord account with Hydra Tech's OpenID application, ensure you do so with the correct discord account that you purchased the plugins with
 
-# Windows 32-bit
+## Windows 32-bit
 
 1. Download the client launcher [[click here](https://osrsplugins.com/static/natives/hydra-launcher-3.2.0-x86-setup.exe)]
 2. Right-click the downloaded file (hydra-launcher-3.2.0-x86-setup.exe), and select Run as administrator
@@ -33,7 +33,7 @@
 8. Open Runelite by using the Windows search feature or by using the Runelite desktop icon shortcut (if you opted for this)
 9. The Hydra Runelite client will begin to launch. You will be asked to authorise your discord account with Hydra Tech's OpenID application, ensure you do so with the correct discord account that you purchased the plugins with
 
-# MacOS aarch64
+## MacOS aarch64
 
 1. Download the client launcher [[click here](https://osrsplugins.com/static/natives/hydra-launcher-3.2.0-aarch64.dmg)]
 2. Double click the downloaded file (hydra-launcher-3.2.0-aarch64.dmg), a window should pop up with a runelite icon and folder icon
@@ -44,7 +44,7 @@
 7. You might be prompted to ask if you're sure you want to open it, then click "Open"
 8. The Hydra Runelite client will begin to launch. You will be asked to authorise your discord account with Hydra Tech's OpenID application, ensure you do so with the correct discord account that you purchased the plugins with
 
-# MacOS Intel
+## MacOS Intel
 
 1. Download the client launcher [[click here](https://osrsplugins.com/static/natives/hydra-launcher-3.2.0-x64.dmg)]
 2. Double click the downloaded file (hydra-launcher-3.2.0-x64.dmg), a window should pop up with a runelite icon and folder icon
