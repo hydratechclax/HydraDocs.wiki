@@ -2,12 +2,12 @@
 
 1. Download the Jar launcher [[click here](https://osrsplugins.com/static/natives/hydra-launcher-3.2.0.jar)]
 2. Ensure you have OpenJDK17 Installed
-3. Windows (x64): https://tinyurl.com/Java-17-Windows-x64
-4. Linux (x64): https://tinyurl.com/Java-17-Linux-x64
-5. MacOS (aarch64): https://tinyurl.com/Java-17-MacOS
-6. MacOS (Intel x64): https://tinyurl.com/Java-17-Intel-x64
-7. Launch the hydra-launcher-3.2.0.jar jar using OpenJDK
-8. The Hydra Runelite client will begin to launch. You will be asked to authorise your discord account with Hydra Tech's OpenID application, ensure you do so with the correct discord account that you purchased the plugins with
+ * Windows (x64): https://tinyurl.com/Java-17-Windows-x64
+ * Linux (x64): https://tinyurl.com/Java-17-Linux-x64
+ * MacOS (aarch64): https://tinyurl.com/Java-17-MacOS
+ * MacOS (Intel x64): https://tinyurl.com/Java-17-Intel-x64
+3. Launch the hydra-launcher-3.2.0.jar jar using OpenJDK
+4. The Hydra Runelite client will begin to launch. You will be asked to authorise your discord account with Hydra Tech's OpenID application, ensure you do so with the correct discord account that you purchased the plugins with
 
 ## Windows 64-bit
 
