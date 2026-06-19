@@ -7,7 +7,7 @@ Content
 
 We have a number of developers at Hydra Tech, each developer has their own respective fees for certain actions, you can find a full transparent list of them below.
 
- | Essentials | Himon | Mikester | noCap | Owain | xKylee
+  | Essentials | Himon | Mikester | noCap | Owain | xKylee
 -- | -- | -- | -- | -- | -- | --
 HWID Reset | $5 | $10 | $10 | $10 | n/a | $10 
 Additional HWID Slot | n/a | $15-35 | $35 | n/a | n/a | $35
