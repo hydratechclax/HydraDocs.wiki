@@ -13,3 +13,5 @@ Additional HWID Slot | n/a | $15-35 | $35 | n/a | n/a | $35
 License Recovery | n/a | n/a | n/a | $5 | $10 | $15
 Re-Invitation & Setup | $5 | n/a | n/a | $15 | $10 | $10
 Discord Transfer | $20 | $15 | $20 | $30 | $20 | $30
+
+**Please note, the fees only apply where you own plugin(s) from that specific developer.**
