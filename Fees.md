@@ -1,13 +1,12 @@
-Content
-
-- HWID Resets
-- Additional HWIDS
-- License Recovery
-- Reinvites
-
 We have a number of developers at Hydra Tech, each developer has their own respective fees for certain actions, you can find a full transparent list of them below.
 
-  | Essentials | Himon | Mikester | noCap | Owain | xKylee
+- HWID Reset | This will clear the registered device against your plugin(s), allowing you to move it to another device. This service is required if you change any hardware, or perform any software that changes your device's hardware id.
+- Additional HWID Slot | This will allow you to add your plugin to an additional device, most are restricted to one (1) by default.
+- License Recovery | All license keys are sent to you directly by our license transaction bots inside your ticket and via DM. You can easily find these by checking your DMs/Transcripts. In the event that you can't locate them, you can pay to recover.
+- Re-Invitation & Setup | Should you leave our servers, there is a fee for re-invitation and role/perm setup.
+- Discord Transfer | Should you wish to transfer your plugins to a different discord account, we charge a fee.
+
+Service | Essentials | Himon | Mikester | noCap | Owain | xKylee
 -- | -- | -- | -- | -- | -- | --
 HWID Reset | $5 | $10 | $10 | $10 | n/a | $10 
 Additional HWID Slot | n/a | $15-35 | $35 | n/a | n/a | $35
